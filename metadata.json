@@ -1,0 +1,6 @@
+{
+  "name": "AI Powered Quiz Generation System",
+  "description": "ระบบสร้างข้อสอบอัตโนมัติด้วย Gemini AI สำหรับสร้าง แก้ไข ทดลองทำ ตรวจคะแนน และจัดเก็บประวัติข้อสอบ (โครงงาน ปวช.3 เทคโนโลยีธุรกิจดิจิทัล)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
